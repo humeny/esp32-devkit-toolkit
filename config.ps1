@@ -3,14 +3,12 @@
 
 @{
     # ESP-IDF installation (the directory that contains export.ps1 and tools/)
-    IdfPath      = 'D:\esp\esp-idf-v6.1'
+    IdfPath      = 'C:\Espressif\frameworks\esp-idf-v6.1'
 
     # Toolchain install location (IDF_TOOLS_PATH). Usually <user>\.espressif or a custom dir
-    IdfToolsPath = 'D:\esp\.espressif'
-
+    IdfToolsPath = 'C:\Espressif\tools'
     # Your firmware project (contains CMakeLists.txt and main/)
-    ProjectPath  = 'D:\xiaozhi\src\xiaozhi-esp32'
-
+    ProjectPath  = 'C:\work\my-firmware'
     # Serial
     DefaultPort  = 'COM5'
     MonitorBaud  = 115200
