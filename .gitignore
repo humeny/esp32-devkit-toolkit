@@ -1,0 +1,8 @@
+logs/
+*.log
+*.bin
+*.elf
+*.map
+build/
+__pycache__/
+.vscode/
